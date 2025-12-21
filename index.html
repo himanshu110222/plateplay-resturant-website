@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plate Play Cafe</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<!-- WhatsApp Order Button -->
+<a href="https://wa.me/918579060616?text=Hello%20Plate%20Play%20Cafe,%20I%20would%20like%20to%20place%20an%20order."
+   class="whatsapp-float"
+   target="_blank"
+   aria-label="WhatsApp Order">
+
+  <svg viewBox="0 0 32 32" width="32" height="32">
+    <circle cx="16" cy="16" r="16" fill="white" opacity="0"/>
+    <path fill="white"
+      d="M16 3C9.4 3 4 8.1 4 14.5c0 2.6.9 5.1 2.6 7.1L5 29l7.6-1.9
+      c1.1.3 2.2.5 3.4.5 6.6 0 12-5.1 12-11.5S22.6 3 16 3zm6.6
+      15.9c-.3.9-1.6 1.6-2.3 1.7-.7.1-1.6.2-2.6-.1-.6-.2-1.4-.4-2.4-.8
+      -4.2-1.8-6.9-6-7.1-6.3-.2-.3-1.7-2.2-1.7-4.2 0-2 .9-3 1.3-3.4
+      .3-.4.8-.5 1.1-.5h.8c.3 0 .6-.1.9.6.3.7 1.1 2.7 1.2 2.9
+      .1.2.2.5 0 .8-.2.3-.3.5-.6.8-.3.3-.6.6-.9.9
+      -.3.3-.6.6-.3 1.2.3.6 1.4 2.2 3 3.6
+      2.1 1.9 3.8 2.5 4.4 2.8.6.3.9.2 1.2-.1.4-.4
+      1.4-1.6 1.8-2.2.4-.6.7-.5 1.2-.3
+      .5.2 3 .9 3.5 1.1.5.2.9.3 1 .5.1.2.1 1-.2 1.9z"/>
+  </svg>
+
+</a>
+
+<body>
+
+<header>
+  <nav>
+    <h1 class="logo">Plate Play Cafe</h1>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#reservation">Reservation</a></li>
+      <li><a href="#location">Location</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section id="home" class="hero">
+  <div class="hero-content">
+    <h2>Where Taste Meets Play</h2>
+    <p>Premium Cafe Experience with Fun & Flavor</p>
+    <a href="#reservation" class="btn">Book a Table</a>
+  </div>
+</section>
+
+<section id="about" class="section fade">
+  <h2>About Us</h2>
+  <p>
+     At Plate Play Cafe, we believe dining should be more than just a meal — it should be an experience.
+    We bring together delicious cuisine, vibrant ambiance, and playful energy to create a place where food
+    meets fun. Whether you’re catching up with friends, hosting a family outing, or just in need of great
+    coffee and unforgettable moments, our cafe offers something for everyone. From handcrafted beverages
+    and gourmet dishes to interactive vibes and relaxing spaces, Plate Play Cafe is your destination for
+    taste, laughter, and memorable connections. Come for the food, stay for the experience!
+  </p>
+</section>
+
+<section id="menu" class="section fade">
+  <h2>Our Signature Dishes</h2>
+
+  <div class="menu-grid">
+
+    <div class="dish-card">
+      <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092" alt="Grilled Burger">
+      <h3>Grilled Cheese Burger</h3>
+    </div>
+
+    <div class="dish-card">
+      <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe" alt="Pasta">
+      <h3>Italian White Sauce Pasta</h3>
+    </div>
+
+    <div class="dish-card">
+      <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38" alt="Pizza">
+      <h3>Wood Fired Pizza</h3>
+    </div>
+
+    <div class="dish-card">
+      <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b" alt="Dessert">
+      <h3>Chocolate Lava Cake</h3>
+    </div>
+
+    <div class="dish-card">
+      <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93" alt="Coffee">
+      <h3>Signature Cold Coffee</h3>
+    </div>
+
+  </div>
+</section>
+
+
+<section id="reservation" class="section fade">
+  <h2>Reserve Your Table</h2>
+
+  <form class="reservation-form" id="reservationForm">
+
+    <!-- Name -->
+    <input type="text" placeholder="Your Name" required>
+
+    <!-- Date -->
+    <input type="date" required>
+
+    <!-- Time -->
+    <input type="time" required>
+
+    <!-- Number of Persons -->
+    <select required>
+      <option value="">Number of Persons</option>
+      <option>1 Person</option>
+      <option>2 Persons</option>
+      <option>3–4 Persons</option>
+      <option>5–6 Persons</option>
+      <option>7+ Persons</option>
+    </select>
+
+    <!-- Table Type -->
+    <select required>
+      <option value="">Select Table Type</option>
+      <option>💑 Couple Table</option>
+      <option>👨‍👩‍👧‍👦 Family Table</option>
+      <option>🧑‍🤝‍🧑 Friends Table</option>
+    </select>
+
+    <button type="submit">Reserve Now</button>
+  </form>
+</section>
+
+
+<section id="location" class="section fade">
+  <h2>Our Location</h2>
+  
+  <!-- Google Maps Embed with Red Marker -->
+  <div class="map-container">
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3505.861651945813!2d76.70893731508555!3d30.67749198172464!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3910213633245dd5%3A0x83bfc31a8d5f8d28!2sPlatePlay%20Cafe!5e0!3m2!1sen!2sin!4v1702600000000!5m2!1sen!2sin"
+      width="100%"
+      height="400"
+      style="border:0;"
+      allowfullscreen=""
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade"
+    ></iframe>
+  </div>
+
+  <p>📍 First Floor, SCO 31 & 32, Jubilee Junction, Airport Road, Sector 66, Sahibzada Ajit Singh Nagar, Punjab 160062</p>
+</section>
+
+
+<section id="contact" class="section fade">
+  <h2>Contact Us</h2>
+  <p>📞 +91 8579060616</p>
+  <p>📧 plateplaycafe@gmail.com</p>
+</section>
+
+<footer>
+  <p>© 2025 Plate Play Cafe. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
